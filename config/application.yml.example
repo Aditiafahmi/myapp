@@ -1,0 +1,11 @@
+#RAILS_MASTER_KEY: secret
+#POSTGRES_PASSWORD: secret
+#DATABASE_URL: postgres://postgres:secret@localhost:5432/myapp_development
+#DATABASE_TEST_URL: postgres://postgres:secret@localhost:5432/myapp_test
+## Optional
+#RAILS_MAX_THREADS: '1'
+#RAILS_MIN_THREADS: '1'
+#QUEUE_ADAPTER: async
+###-> allowed values: inline, async, redis, delayed_job, resque
+#RAILS_LOG_TO_STDOUT: any
+#REDIS_URL: redis://localhost:6379/1
