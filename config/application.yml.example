@@ -2,6 +2,8 @@
 #POSTGRES_PASSWORD: secret
 #DATABASE_URL: postgres://postgres:secret@localhost:5432/myapp_development
 #DATABASE_TEST_URL: postgres://postgres:secret@localhost:5432/myapp_test
+#API_KEY: secret
+#NEWSLETTER_SENDER_EMAIL: noreply@lvh.me
 ## Optional
 #RAILS_MAX_THREADS: '1'
 #RAILS_MIN_THREADS: '1'

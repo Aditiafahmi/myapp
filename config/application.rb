@@ -31,5 +31,15 @@ module Myapp
 
     # Don't generate system test files.
     config.generators.system_tests = nil
+
+    # Mailcatcher SMTP Config (Fake Mailbox)
+    config.action_mailer.perform_deliveries = true
+    config.action_mailer.delivery_method = :smtp
+    config.action_mailer.smtp_settings = {
+      address: "lvh.me",
+      domain: 'lvh.me',
+      port: 1025,
+      authentication: :plain
+    }
   end
 end
