@@ -37,8 +37,8 @@ module Myapp
     config.action_mailer.delivery_method = :smtp
     config.action_mailer.default_url_options = { host: "localhost", port: 3000 }
     config.action_mailer.smtp_settings = {
-      address: "localhost",
-      port: 1025,
+      address: ENV.fetch('SMTP_ADDRESS') { 'localhost' },
+      port: ENV.fetch('SMTP_PORT') { '1025' }.to_i,
       authentication: :plain,
       user_name: nil,
       password: nil

@@ -45,6 +45,8 @@ __Production__
 RAILS_MASTER_KEY: d30a0e37119627fdf489859b2e29d2ec
 ```
 
+> Copy `application.yml.example` to `application.yml` and set each values 
+
 ## Run Tests
 
 1. Run PostgreSQL, Redis, and Mailcatcher docker services using `docker compose`
@@ -64,11 +66,20 @@ $ bundle exec rspec spec/
 
 ## Run App
 
+1. Run PostgreSQL, Redis, and Mailcatcher docker services using `docker compose`
+```bash
+$ POSTGRES_PASSWORD=secret docker compose up
+```
+
+2. Start server and delayed job worker using `foreman`
+
 `$ bundle exec foreman start`
 
-Or
+Or run on each CLI separately
 
-`
+`$ bundle exec rails s`
+
+`$ bundle exec rails jobs:work`
 
 ## Project
 
@@ -100,7 +111,7 @@ Build an API-only Rails application that allows users to:
 
 Store sensitive values like:
 
-`SMTP_USERNAME` and `SMTP_PASSWORD` for email delivery.
+`SMTP_ADDRESS` and `SMTP_PORT` for email delivery.
 
 `NEWSLETTER_SENDER_EMAIL`.
 
