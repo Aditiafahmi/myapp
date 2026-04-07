@@ -19,11 +19,11 @@ class UsersController < ApplicationController
     end
   end
 
-  # def destroy
-  #   user =User.find(params[:id])
-  #   user.destroy
-  #   render json: { message: "User unsubscribed successfully" }, status: :ok
-  # end
+  def destroy
+    user =User.find(params[:id])
+    user.destroy
+    render json: { message: "User unsubscribed successfully" }, status: :ok
+  end
 
   private 
 
